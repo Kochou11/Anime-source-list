@@ -94,8 +94,16 @@ const animeData = {
             image: "https://d9hhrg4mnvzow.cloudfront.net/welcome.hidive.com/a601d032-favicon-64x64.png",
             rating: 2.8
           },
-          ],
-          //downloading resources 
+        
+          {
+                name: "vivyTV",
+                url: "https://vivyv.com",
+                desc: "A small anime streaming site I built myself. No ads, no popups, just open and watch.",
+                tags: ["Free", "No Ads"],
+                image: "https://vivyv.com/static/logo.be11d92e3a.png"
+            },
+            ],
+            //downloading resources 
           downloading: [
               {
                 name: 'Nyaa',
