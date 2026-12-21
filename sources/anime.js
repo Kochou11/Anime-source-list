@@ -87,6 +87,13 @@ const animeData = {
              
            
           {
+            name: 'SakuSaku',
+            url: 'https://sakusaku.to/en/?utm_source=directory&utm_campaign=dir-nihonnav',
+            desc: 'Multilingual anime catalog (6 interface languages) that routes each episode to external players and shows which audio and subtitle tracks were confirmed for it. Does not host video itself.',
+            tags: ['Multi Language', 'Scraper'],
+            image: 'https://sakusaku.to/static/favicon.svg',
+          },
+          {
             name: "HIDIVE",
             desc: "Streaming service that delivers simulcasts, fresh dubs, uncensored titles, deep cuts and more.Affordable licensed service with exclusive anime, but region-locked, smaller library, and slightly lower quality.",
             tags: ["Licensed", "Simulcast", "Affordable"],
