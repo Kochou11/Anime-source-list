@@ -1,11 +1,21 @@
 const animeData = {
     streaming: [
+        
       {
             name: 'AnimeAct',
             url: 'https://animeact.com',
             desc: 'Streaming Anime and baca manga subtittle indonesia platform featuring anime, manga, manhwa and manhua across multiple genres.',
             tags: ['Anime', 'Manga'],
             image: 'https://i.postimg.cc/CMP9yVbG/animeact.jpg',
+            rating: 4
+        },
+              {
+      {
+            name: 'NikaStream',
+            url: 'https://nikastream.blog',
+            desc: 'Free anime streaming with Sub/Dub and Hindi multi-audio on supported titles, limited downloads, clean URLs, 5 themes, PWA, Watch Together and bookmarks sync. Ads-supported with optional premium, no forced signup.',
+            tags: ['Sub', 'Dub', 'Hindi', 'HD', 'ADs'],
+            image: 'https://www.google.com/s2/favicons?domain=nikastream.blog&sz=128',
             rating: 4
         },
               {
