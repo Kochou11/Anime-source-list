@@ -94,6 +94,13 @@ const animeData = {
             image: "https://d9hhrg4mnvzow.cloudfront.net/welcome.hidive.com/a601d032-favicon-64x64.png",
             rating: 2.8
           },
+        {
+    name: 'Anime World',
+    url: 'https://www.animeworld.stream',
+    desc: 'Anime discovery and streaming platform featuring trending and seasonal anime, movies, English sub and dub, watchlists, viewing history, and multiple streaming servers. No intrusive website ads or pop-ups.',
+    tags: ['Sub', 'Dub', 'HD', 'Ad-free', 'Watchlist'],
+    image: 'https://www.animeworld.stream/anime-images/anime-world-icon-192.png',
+},
           ],
           //downloading resources 
           downloading: [
